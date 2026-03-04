@@ -168,10 +168,54 @@
             <p>If you're not happy with your designs, we'll revise them until you are — or give you a full refund. No questions asked.</p>
         </div>
 
-        <div id="order" style="margin-top: 80px; text-align: center;">
+        <div id="order" style="margin-top: 80px;">
             <h2 class="section-title">Ready to Get Started?</h2>
-            <p style="font-size: 1.2em; margin-bottom: 30px;">Fill out the order form below and we'll get to work immediately.</p>
-            <a href="https://forms.gle/PLACEHOLDER" class="cta-button" style="font-size: 1.3em; padding: 20px 50px;">Place Your Order →</a>
+            <p style="font-size: 1.2em; margin-bottom: 30px; text-align: center;">Fill out the order form below and we'll get to work immediately.</p>
+            
+            <form action="https://formsubmit.co/sean@seancorcoran.me" method="POST" style="max-width: 600px; margin: 0 auto; text-align: left;">
+                <input type="hidden" name="_subject" value="New AI Thumbnail Service Order">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Name *</label>
+                    <input type="text" name="name" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Email *</label>
+                    <input type="email" name="email" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Package *</label>
+                    <select name="package" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        <option value="">Select a package</option>
+                        <option value="YouTube Thumbnails ($29)">YouTube Thumbnails - $29</option>
+                        <option value="Image Editing ($39)">Image Editing - $39</option>
+                    </select>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Project Details *</label>
+                    <textarea name="details" required rows="6" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;" placeholder="For thumbnails: channel name, video topic, style preferences, text to include, brand colors&#10;&#10;For image editing: describe what needs to be done"></textarea>
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Reference Links</label>
+                    <input type="text" name="references" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;" placeholder="Paste URLs to reference images or examples">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px;">
+                        <input type="checkbox" name="rush" value="yes" style="margin-right: 5px;">
+                        Rush Delivery (+$15-20)
+                    </label>
+                </div>
+                
+                <button type="submit" class="cta-button" style="width: 100%; font-size: 1.3em; padding: 20px; border: none; cursor: pointer;">Submit Order →</button>
+                
+                <p style="text-align: center; margin-top: 15px; color: #666; font-size: 0.9em;">After submitting, you'll receive payment instructions via email.</p>
+            </form>
         </div>
     </div>
 
